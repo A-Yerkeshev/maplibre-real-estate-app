@@ -2,11 +2,13 @@ import { useEffect, useRef, useState } from 'react'
 import maplibregl from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import areasData from '../areas.json'
+import apartmentsData from '../apartments.json'
 
 const HELSINKI = { lng: 25.0, lat: 60.17 }
 const ZOOM = 10
 const COLOR = '#aa00cc'
 const COLOR_SELECTED = '#6600aa'
+
 
 const areasGeoJSON = {
   type: 'FeatureCollection',
@@ -48,6 +50,14 @@ export default function Map() {
         type: 'line',
         source: 'areas',
         paint: { 'line-color': COLOR, 'line-width': 2 },
+      })
+
+      apartmentsData.forEach((apt) => {
+        const marker = new maplibregl.Marker({ color: '#9900cc' })
+          .setLngLat([apt.longitude, apt.latitude])
+          .addTo(map)
+        const inner = marker.getElement().querySelector('[fill="#FFFFFF"]')
+        if (inner) inner.setAttribute('fill', '#222222')
       })
 
       map.on('click', 'areas-fill', (e) => {
