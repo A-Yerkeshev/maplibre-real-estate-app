@@ -22,6 +22,7 @@ const areasGeoJSON = {
 export default function Map() {
   const containerRef = useRef(null)
   const mapRef = useRef(null)
+  const markersRef = useRef([])
   const [selected, setSelected] = useState(null)
 
   useEffect(() => {
@@ -68,6 +69,7 @@ export default function Map() {
           .addTo(map)
         const inner = marker.getElement().querySelector('[fill="#FFFFFF"]')
         if (inner) inner.setAttribute('fill', '#222222')
+        markersRef.current.push({ marker, city: apt.city })
       })
 
       map.on('click', 'areas-fill', (e) => {
@@ -97,6 +99,12 @@ export default function Map() {
   useEffect(() => {
     const map = mapRef.current
     if (!map || !map.isStyleLoaded()) return
+
+    markersRef.current.forEach(({ marker, city }) => {
+      const visible = !selected || city === selected
+      marker.getElement().style.display = visible ? '' : 'none'
+      if (!visible && marker.getPopup()?.isOpen()) marker.togglePopup()
+    })
 
     map.setPaintProperty('areas-fill', 'fill-color', [
       'case', ['==', ['get', 'name'], selected ?? ''],
