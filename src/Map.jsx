@@ -53,8 +53,18 @@ export default function Map() {
       })
 
       apartmentsData.forEach((apt) => {
+        const popup = new maplibregl.Popup({ offset: 40 }).setHTML(`
+          <img src="/${apt.image}" alt="Apartment" style="width:100%;height:140px;object-fit:cover;border-radius:4px;display:block;" />
+          <div style="padding:8px 0 4px;">
+            <div style="font-weight:600;font-size:15px;">€${apt.price.toLocaleString()}</div>
+            <div style="font-size:13px;color:#555;">${apt.area} m²</div>
+            <div style="font-size:12px;color:#444;margin-top:6px;line-height:1.4;">${apt.description}</div>
+          </div>
+        `)
+
         const marker = new maplibregl.Marker({ color: '#9900cc' })
           .setLngLat([apt.longitude, apt.latitude])
+          .setPopup(popup)
           .addTo(map)
         const inner = marker.getElement().querySelector('[fill="#FFFFFF"]')
         if (inner) inner.setAttribute('fill', '#222222')
