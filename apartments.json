@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "city": "Helsinki",
+    "price": 485000,
+    "area": 52,
+    "description": "Valoisa ja tilava kaksio sijaitsee rauhallisella kadulla lähellä palveluja. Asunnossa on uusittu keittiö sekä moderni kylpyhuone. Parkettilattiapinnat ja korkeat katot luovat kodikkaan tunnelman. Erinomainen julkinen liikenneyhteys keskustaan.",
+    "image": "3.png",
+    "latitude": 60.1699,
+    "longitude": 24.9384
+  },
+  {
+    "id": 2,
+    "city": "Helsinki",
+    "price": 672000,
+    "area": 78,
+    "description": "Arvokas kolmio Töölössä upean puiston läheisyydessä. Asunto on remontoitu tyylikkäästi säilyttäen alkuperäisiä 1930-luvun piirteitä. Tilava olohuone ja avokeittiö sopivat erinomaisesti perheille. Taloyhtiössä sauna ja pyykinkuivatustilat.",
+    "image": "7.png",
+    "latitude": 60.1756,
+    "longitude": 24.9200
+  },
+  {
+    "id": 3,
+    "city": "Helsinki",
+    "price": 389000,
+    "area": 38,
+    "description": "Viihtyisä yksiö Kalliossa täydellisessä sijainnissa. Kaikki arjen palvelut ovat kävelymatkan päässä. Asunto on hyväkuntoinen ja muuttovalmis. Sopii erinomaisesti ensiasunnon ostajalle tai sijoittajalle.",
+    "image": "1.png",
+    "latitude": 60.1847,
+    "longitude": 24.9503
+  },
+  {
+    "id": 4,
+    "city": "Helsinki",
+    "price": 545000,
+    "area": 63,
+    "description": "Tyylikäs kaksio Punavuoressa historiallisessa kivitalossa. Asunnossa on korkeat katot ja suuret ikkunat, jotka päästävät runsaasti valoa sisään. Keittiö on uusittu laadukkailla materiaaleilla. Kuuluu arvostettuun taloyhtiöön hyvällä yhtiövastikkeella.",
+    "image": "5.png",
+    "latitude": 60.1605,
+    "longitude": 24.9390
+  },
+  {
+    "id": 5,
+    "city": "Helsinki",
+    "price": 312000,
+    "area": 34,
+    "description": "Siisti yksiö Itä-Helsingissä hyvien kulkuyhteyksien varrella. Metro vie sinut keskustaan alle 15 minuutissa. Asunto sopii hyvin vuokrattavaksi tai omaan käyttöön. Taloyhtiö on hyvin hoidettu ja yhtiövastike edullinen.",
+    "image": "9.png",
+    "latitude": 60.2033,
+    "longitude": 25.0795
+  },
+  {
+    "id": 6,
+    "city": "Helsinki",
+    "price": 798000,
+    "area": 95,
+    "description": "Loistelias kolmio Eirassa merellisessä ympäristössä. Asunnosta avautuu osittainen merinäköala ja se sijaitsee lähellä rantapromenadia. Korkealaatuiset materiaalit ja designkeittiö tekevät asunnosta täydellisen kodin. Taloyhtiössä on oma sauna ja yhteinen terassi.",
+    "image": "2.png",
+    "latitude": 60.1546,
+    "longitude": 24.9350
+  },
+  {
+    "id": 7,
+    "city": "Helsinki",
+    "price": 430000,
+    "area": 48,
+    "description": "Kaunis kaksio Kruununhaassa vanhojen lehtikuusipuistojen keskellä. Asunnossa on säilytetty alkuperäiset puu-ikkunat ja stukkokoristeet. Täysin uusittu kylpyhuone ja keittiö modernilla tyylillä. Erittäin haluttu alue lähellä Senaatintoria.",
+    "image": "4.png",
+    "latitude": 60.1718,
+    "longitude": 24.9594
+  },
+  {
+    "id": 8,
+    "city": "Helsinki",
+    "price": 567000,
+    "area": 69,
+    "description": "Tilava kolmio Meilahden hiljaisella asuinalueella. Perheasunto lähellä hyviä kouluja ja päiväkoteja. Asunnossa on kaksi erillistä makuuhuonetta sekä tilava parveike. Taloyhtiön piha on viihtyisä ja rauhallinen.",
+    "image": "6.png",
+    "latitude": 60.1883,
+    "longitude": 24.8984
+  },
+  {
+    "id": 9,
+    "city": "Helsinki",
+    "price": 355000,
+    "area": 42,
+    "description": "Moderni kaksio Arabianrannassa uudehkossa taloyhtiössä. Asunto on valmistunut vuonna 2015 ja on edelleen hyvässä kunnossa. Lasitettu parveke ja tehokas pohjaratkaisu. Metroasema on kävelymatkan päässä.",
+    "image": "8.png",
+    "latitude": 60.2093,
+    "longitude": 25.0196
+  },
+  {
+    "id": 10,
+    "city": "Helsinki",
+    "price": 623000,
+    "area": 82,
+    "description": "Upea kolmio Lauttasaaressa luonnonkauniilla paikalla. Asunto sijaitsee kerrostalon ylimmässä kerroksessa hienoin näköaloin. Avara olohuone sopii loistavasti viihteen ja oleskelun yhdistämiseen. Taloyhtiössä on oma sauna sekä ranta.",
+    "image": "10.png",
+    "latitude": 60.1544,
+    "longitude": 24.8695
+  },
+  {
+    "id": 11,
+    "city": "Helsinki",
+    "price": 450000,
+    "area": 55,
+    "description": "Valoisaasti pohjoispäin sijoittuva kaksio Pasilassa uudisrakennuksessa. Asunto on valmistunut 2019 ja siinä on kaikki nykyaikaiset mukavuudet. Energiatehokas taloyhtiö pienillä hoitokuluilla. Pasilan asema on muutaman minuutin kävelymatkan päässä.",
+    "image": "3.png",
+    "latitude": 60.1998,
+    "longitude": 24.9320
+  },
+  {
+    "id": 12,
+    "city": "Helsinki",
+    "price": 875000,
+    "area": 102,
+    "description": "Eksklusiivinen neliö Kaivopuistossa upean puiston vieressä. Asunto on täysin remontoitu korkealaatuisilla materiaaleilla. Kattoikkuna ja avara oleskelutila tekevät asunnosta erityisen viihtyisän. Yksi Helsingin arvostetuimmista asuinalueista.",
+    "image": "2.png",
+    "latitude": 60.1495,
+    "longitude": 24.9543
+  },
+  {
+    "id": 13,
+    "city": "Helsinki",
+    "price": 339000,
+    "area": 37,
+    "description": "Kompakti yksiö Herttoniemessä metroaseman välittömässä läheisyydessä. Hyvä valinta sijoitusasunnoksi tai ensimmäiseksi omaksi kodiksi. Asunto on siisti ja toimiva, täysin muuttovalmis. Alueen palvelut ovat monipuoliset.",
+    "image": "7.png",
+    "latitude": 60.1935,
+    "longitude": 25.0294
+  },
+  {
+    "id": 14,
+    "city": "Helsinki",
+    "price": 510000,
+    "area": 61,
+    "description": "Selkeä ja moderni kaksio Vallilassa uudistetussa talossa. Asunto on varustettu uudella keittiöllä ja kylpyhuoneella. Parvekkeilta näkyy vehreä piha-alue. Alue kehittyy jatkuvasti ja tarjoaa erinomaisia palveluita.",
+    "image": "5.png",
+    "latitude": 60.1953,
+    "longitude": 24.9680
+  },
+  {
+    "id": 15,
+    "city": "Helsinki",
+    "price": 398000,
+    "area": 46,
+    "description": "Rauhallinen kaksio Tapaninkylässä omakotitalomaisen tunnelman asuinalueella. Talo sijaitsee vehreässä ympäristössä lähellä ulkoilumahdollisuuksia. Asunto sopii hyvin perheelle tai pariskunnalle. Yhteystarpeet hoidettu bussilla kaupungin keskustaan.",
+    "image": "1.png",
+    "latitude": 60.2555,
+    "longitude": 25.0028
+  },
+  {
+    "id": 16,
+    "city": "Helsinki",
+    "price": 720000,
+    "area": 88,
+    "description": "Tyylikäs kolmio Ullanlinnassa historiallisessa kivitalossa. Asunto on täysin uusittu säilyttäen vanhan rakennuksen charm. Keittiö on varustettu ammattimaisilla kodin laitteilla. Yksi Helsingin kalleimmista ja halatuimmista alueista.",
+    "image": "6.png",
+    "latitude": 60.1568,
+    "longitude": 24.9417
+  },
+  {
+    "id": 17,
+    "city": "Helsinki",
+    "price": 305000,
+    "area": 32,
+    "description": "Edullinen yksiö Kontulassa toimivalla pohjaratkaisulla. Raikas ja siisti asunto, jossa on uusittu kylpyhuone. Metro vie nopeasti Helsingin ydinkeskustaan. Sopii ensiasunnon ostajalle tai sijoittajalle.",
+    "image": "9.png",
+    "latitude": 60.2393,
+    "longitude": 25.0871
+  },
+  {
+    "id": 18,
+    "city": "Helsinki",
+    "price": 585000,
+    "area": 74,
+    "description": "Raikas kolmio Munkkiniemessä meren läheisyydessä. Asunto sijaitsee arvostetussa kivitalossa hyvien palveluiden äärellä. Kaksi erillisestä makuuhuonetta sekä tilava olohuone. Hyvät julkiset yhteydet ja helppo autopaikkatilanne.",
+    "image": "4.png",
+    "latitude": 60.1852,
+    "longitude": 24.8788
+  },
+  {
+    "id": 19,
+    "city": "Helsinki",
+    "price": 462000,
+    "area": 57,
+    "description": "Toimiva kaksio Pihlajamäessä rauhallisessa puistomaisessa ympäristössä. Asunto on remontoitu hyvällä maulla uusioelementeillä. Lasitettu parveke tarjoaa suojaisen ulko-oleskelutilan. Hyvät bussiyhteydet ja lähikaupat saatavilla.",
+    "image": "8.png",
+    "latitude": 60.2291,
+    "longitude": 25.0130
+  },
+  {
+    "id": 20,
+    "city": "Helsinki",
+    "price": 630000,
+    "area": 79,
+    "description": "Upea perheasunto Haagassa omakotitaloalueen reunalla. Asunnossa on kolme makuuhuonetta sekä iso ruokailukeittiö. Taloyhtiön piha on vehreä ja tilava lasten leikeille. Hyvät koulut ja päiväkodit lähellä.",
+    "image": "10.png",
+    "latitude": 60.2135,
+    "longitude": 24.8942
+  },
+  {
+    "id": 21,
+    "city": "Espoo",
+    "price": 385000,
+    "area": 56,
+    "description": "Kaunis kaksio Tapiolassa kuuluisan kaupunkipuiston vieressä. Asunto on hyväkuntoinen ja tarjoaa kodikkaan asuinympäristön. Moderni keittiö ja uusittu kylpyhuone. Kulttuurikeskus ja ostoskeskus kävelymatkan päässä.",
+    "image": "2.png",
+    "latitude": 60.1793,
+    "longitude": 24.8029
+  },
+  {
+    "id": 22,
+    "city": "Espoo",
+    "price": 295000,
+    "area": 43,
+    "description": "Toimiva kaksio Leppävaarassa täydellisessä sijainnissa. Sellon kauppakeskus ja rautatieasema ovat aivan vieressä. Asunto on siisti ja hyvin pidetty. Erinomaiset julkiset liikenneyhteydet Helsinkiin.",
+    "image": "5.png",
+    "latitude": 60.2194,
+    "longitude": 24.8118
+  },
+  {
+    "id": 23,
+    "city": "Espoo",
+    "price": 472000,
+    "area": 71,
+    "description": "Tilavа kolmio Matinkylässä metroaseman lähellä. Asunto on uudistunut 2018 ja siinä on nykyaikaiset pinnat. Suuri lasitettu parveke tarjoaa lisäoleskelutilaa. Iso ostoskeskus Iso Omena on juuri vieressä.",
+    "image": "7.png",
+    "latitude": 60.1573,
+    "longitude": 24.7334
+  },
+  {
+    "id": 24,
+    "city": "Espoo",
+    "price": 218000,
+    "area": 35,
+    "description": "Edullinen yksiö Espoon Suurpellossa moderneissa puitteissa. Uudehko taloyhtiö vuodelta 2016 hyvällä energialuokituksella. Asunto sopii opiskelijalle tai nuorelle pariskunnalle. Kauppakeskus ja metro lyhyen matkan päässä.",
+    "image": "3.png",
+    "latitude": 60.1663,
+    "longitude": 24.7212
+  },
+  {
+    "id": 25,
+    "city": "Espoo",
+    "price": 348000,
+    "area": 52,
+    "description": "Viihtyisä kaksio Espoon Haukilahdessa meren välittömässä läheisyydessä. Asunto tarjoaa upean merinäköalan lasitetulta parvekkeelta. Taloyhtiöllä on oma ranta ja venepaikat. Idyllinen asuinalue hyvine palveluineen.",
+    "image": "1.png",
+    "latitude": 60.1653,
+    "longitude": 24.8081
+  },
+  {
+    "id": 26,
+    "city": "Espoo",
+    "price": 415000,
+    "area": 64,
+    "description": "Tyylikäs kolmio Keilaniemessä modernissa asuintornissa. Asunto sijaitsee korkealla kerroksessa upein näköaloin. Laadukkaat materiaalit ja avoin pohjaratkaisu. Metroasema on talon vieressä.",
+    "image": "9.png",
+    "latitude": 60.1844,
+    "longitude": 24.8181
+  },
+  {
+    "id": 27,
+    "city": "Espoo",
+    "price": 265000,
+    "area": 40,
+    "description": "Siisti yksiö Olarin rauhallisella asuinalueella. Asunto on hyväkuntoinen ja muuttovalmis. Lähipalvelut ja koulu aivan lähellä. Bussiyhteydet Helsinkiin ja Espoon keskukseen ovat hyvät.",
+    "image": "6.png",
+    "latitude": 60.1630,
+    "longitude": 24.7613
+  },
+  {
+    "id": 28,
+    "city": "Espoo",
+    "price": 490000,
+    "area": 78,
+    "description": "Laadukas kolmio Westendissä viihtyisässä ympäristössä. Asunto on remontoitu laadukkailla materiaaleilla. Hyvä pihavaihtoehto perheelle ja koirille. Tapiolan palvelut ja puisto lähellä.",
+    "image": "4.png",
+    "latitude": 60.1699,
+    "longitude": 24.8339
+  },
+  {
+    "id": 29,
+    "city": "Espoo",
+    "price": 175000,
+    "area": 28,
+    "description": "Kompakti yksiö Karakallion kerrostalossa hyvällä sijainnilla. Asunto on selkeä ja toimiva ensiasunnoksi tai sijoitukseksi. Linja-autoreitti suoraan Helsinkiin. Alue on rauhallinen ja asukasystävällinen.",
+    "image": "10.png",
+    "latitude": 60.2101,
+    "longitude": 24.7843
+  },
+  {
+    "id": 30,
+    "city": "Espoo",
+    "price": 330000,
+    "area": 49,
+    "description": "Raikas kaksio Suomenojalla lähellä merenrantaa. Asunnosta on kaunis näkymä ympäröivään luontoon. Alue on suosittu veneilijöiden ja luontoihmisten parissa. Modernit kodinkoneet ja uusittu kylpyhuone kuuluvat kauppaan.",
+    "image": "8.png",
+    "latitude": 60.1409,
+    "longitude": 24.7191
+  },
+  {
+    "id": 31,
+    "city": "Vantaa",
+    "price": 245000,
+    "area": 46,
+    "description": "Siisti kaksio Tikkurilassa aseman välittömässä läheisyydessä. Junayhteydet sekä Helsinkiin että lentokentälle ovat erinomaiset. Asunto on hyväkuntoinen ja muuttovalmis. Monipuoliset lähipalvelut aivan ovelta.",
+    "image": "1.png",
+    "latitude": 60.2929,
+    "longitude": 25.0432
+  },
+  {
+    "id": 32,
+    "city": "Vantaa",
+    "price": 178000,
+    "area": 32,
+    "description": "Edullinen yksiö Koivukylässä lähellä rautatieasemaa. Asunto soveltuu hyvin sijoitusasunnoksi tai ensimmäiseksi omaksi kodiksi. Alue on rauhallinen perheasuinalue viheralueineen. Lähikauppa aivan naapurissa.",
+    "image": "3.png",
+    "latitude": 60.3081,
+    "longitude": 25.0703
+  },
+  {
+    "id": 33,
+    "city": "Vantaa",
+    "price": 312000,
+    "area": 58,
+    "description": "Valoisa kolmio Myyrmäessä hyvässä kunnossa. Asunto on remontoitu 2017 modernilla otteella. Avoin keittiö ja olohuone muodostavat suuren yhtenäisen tilan. Myyrmäki-keskus ja asema lyhyen kävelymatkan päässä.",
+    "image": "5.png",
+    "latitude": 60.2622,
+    "longitude": 24.8547
+  },
+  {
+    "id": 34,
+    "city": "Vantaa",
+    "price": 395000,
+    "area": 67,
+    "description": "Tilavа kolmio Hämeenkylässä omakotitaloalueella. Asunnossa on kaksi erillisestä makuuhuonetta sekä tilava keittiö. Ympäristö on vehreä ja lapsiystävällinen. Hyvät bussiyhteydet Helsinkiin ja Vantaan muihin osiin.",
+    "image": "7.png",
+    "latitude": 60.2835,
+    "longitude": 24.9143
+  },
+  {
+    "id": 35,
+    "city": "Vantaa",
+    "price": 215000,
+    "area": 38,
+    "description": "Kompakti kaksio Hakunilassa rauhallisessa taloyhtiössä. Asunto on siisti ja toimiva, hyvällä pohjaratkaisulla. Alueen palvelut ovat kattavat ja bussit kulkevat tiheästi. Luonnonalueita löytyy aivan läheltä.",
+    "image": "9.png",
+    "latitude": 60.2945,
+    "longitude": 25.1148
+  },
+  {
+    "id": 36,
+    "city": "Vantaa",
+    "price": 445000,
+    "area": 74,
+    "description": "Laadukas kolmio Aviapolis-alueella lentokenttää vastapäätä. Uudehko kerrostalo vuodelta 2020 hyvällä energiatehokkuudella. Sopii erityisesti paljon matkustaville. Taloyhtiössä on moderni kuntosali ja sauna.",
+    "image": "2.png",
+    "latitude": 60.3169,
+    "longitude": 24.9718
+  },
+  {
+    "id": 37,
+    "city": "Vantaa",
+    "price": 285000,
+    "area": 52,
+    "description": "Kaunis kaksio Rekolan vehreällä asuinalueella. Asunto on hyvinvoitu ja sijaitsi rauhallisessa paikassa. Paikallinen ostoskeskus ja koulu ovat lähellä. Junalla pääsee nopeasti Helsingin keskustaan.",
+    "image": "4.png",
+    "latitude": 60.3094,
+    "longitude": 25.0975
+  },
+  {
+    "id": 38,
+    "city": "Vantaa",
+    "price": 196000,
+    "area": 34,
+    "description": "Edullinen yksiö Variston rauhallisessa kerrostalossa. Asunto sopii hyvin opiskelijalle tai ensiasunnon ostajalle. Alue on hyvin liikennöity busseilla. Ulkoilumahdollisuudet ovat lähellä Vantaanjoen varrella.",
+    "image": "6.png",
+    "latitude": 60.2757,
+    "longitude": 24.9040
+  },
+  {
+    "id": 39,
+    "city": "Vantaa",
+    "price": 355000,
+    "area": 61,
+    "description": "Tilava kaksio Martinlaaksossa hyvien yhteyksien varrella. Asunto on remontoitu laadukkaasti uusilla pintamateriaaleilla. Lasitettu parveke tarjoaa mukavan oleskelutilan kesäisin. Kauppakeskus on kävelymatkan päässä.",
+    "image": "8.png",
+    "latitude": 60.2798,
+    "longitude": 24.8764
+  },
+  {
+    "id": 40,
+    "city": "Vantaa",
+    "price": 468000,
+    "area": 82,
+    "description": "Upea kolmio Pakkalan asuinalueella lähellä Jumbon kauppakeskusta. Asunto on tilava ja toimiva perheelle. Taloyhtiöllä on iso leikkipiha ja autopaikat. Kehätien läheisyys takaa helpon autoyhteyden kaikkialle.",
+    "image": "10.png",
+    "latitude": 60.2914,
+    "longitude": 24.9891
+  },
+  {
+    "id": 41,
+    "city": "Sipoo",
+    "price": 185000,
+    "area": 38,
+    "description": "Rauhallinen yksiö Nikkilässä Sipoon kunnan palvelujen lähellä. Asunto on hyväkuntoinen ja muuttovalmis. Tunnelmalliset puisto- ja luontoreitit ovat helposti saavutettavissa. Sipooseen muuttaminen on ympäristöystävällinen valinta.",
+    "image": "1.png",
+    "latitude": 60.3566,
+    "longitude": 25.3318
+  },
+  {
+    "id": 42,
+    "city": "Sipoo",
+    "price": 265000,
+    "area": 56,
+    "description": "Kaunis kaksio Sipoossa vehreässä maalaismaisemassa. Asunto sijaitsee rauhallisessa taloyhtiössä luonnonkauniissa ympäristössä. Lähellä on hyviä vaellus- ja pyöräilyreittejä. Hyvä bussiyhteys Helsinkiin.",
+    "image": "4.png",
+    "latitude": 60.3712,
+    "longitude": 25.2945
+  },
+  {
+    "id": 43,
+    "city": "Sipoo",
+    "price": 320000,
+    "area": 68,
+    "description": "Tilavа kolmio Söderkullassa Sipoon saariston läheisyydessä. Asunto on remontoitu 2019 moderneilla materiaaleilla. Alue on rauhallinen ja luonnonläheinen. Venepaikka on mahdollista hankkia taloyhtiöltä.",
+    "image": "7.png",
+    "latitude": 60.2748,
+    "longitude": 25.3452
+  },
+  {
+    "id": 44,
+    "city": "Sipoo",
+    "price": 148000,
+    "area": 30,
+    "description": "Kompakti yksiö Sipoossa edulliseen hintaan. Asunto sopii erinomaisesti mökkivaihtoehdoksi tai pysyvään asumiseen. Lähellä on kaunis luonto ja rauhalliset asuinalueet. Yhtiövastike on erittäin edullinen.",
+    "image": "2.png",
+    "latitude": 60.3890,
+    "longitude": 25.2680
+  },
+  {
+    "id": 45,
+    "city": "Sipoo",
+    "price": 378000,
+    "area": 82,
+    "description": "Suuri kolmio Sipoon Gesterbyssa saariston tunnelmassa. Asunto on tilavа ja hyvin toimiva perheelle. Meri on aivan lähellä ja venepaikka on järjestettävissä. Hyvinvoiva taloyhtiö alhaisilla kuluilla.",
+    "image": "5.png",
+    "latitude": 60.2893,
+    "longitude": 25.3986
+  },
+  {
+    "id": 46,
+    "city": "Sipoo",
+    "price": 210000,
+    "area": 46,
+    "description": "Viihtyisä kaksio Sipoonkorven kansallispuiston kupeessa. Luonto on kirjaimellisesti ovella. Asunto on siisti ja hyväkuntoinen. Sopii erinomaisesti luontoihmisille ja ulkoilun harrastajille.",
+    "image": "9.png",
+    "latitude": 60.3488,
+    "longitude": 25.1945
+  },
+  {
+    "id": 47,
+    "city": "Sipoo",
+    "price": 158000,
+    "area": 33,
+    "description": "Pieni mutta toimiva yksiö Sipoon Paippisten kylässä. Asunto on sopiva sijoitusasunnoksi tai loma-asumiseen. Maalaismaisema ja rauhallisuus tarjoavat vastapainon kaupunkielämälle. Edullinen vaihtoehto asunnon ostajalle.",
+    "image": "3.png",
+    "latitude": 60.3318,
+    "longitude": 25.4105
+  },
+  {
+    "id": 48,
+    "city": "Sipoo",
+    "price": 295000,
+    "area": 63,
+    "description": "Kaunis kolmio Sipoon Hindsbyssä historiallisessa kylämiljöössä. Asunto on remontoitu hyvällä maulla säilyttäen perinteisiä elementtejä. Lähellä on hyvät palvelut ja koulu. Ympäristö on turvallinen ja yhteisöllinen.",
+    "image": "6.png",
+    "latitude": 60.3643,
+    "longitude": 25.1582
+  },
+  {
+    "id": 49,
+    "city": "Sipoo",
+    "price": 349000,
+    "area": 76,
+    "description": "Tilava kaksio Sipoossa, josta on näkymät ympäröivään pelto- ja metsämaisemaan. Asunto on uudempi ja varustettu moderneilla kodin laitteilla. Rauhallinen ympäristö sopii perheille. Autonavigaatio toimii hyvin alueella.",
+    "image": "8.png",
+    "latitude": 60.3802,
+    "longitude": 25.3204
+  },
+  {
+    "id": 50,
+    "city": "Sipoo",
+    "price": 225000,
+    "area": 52,
+    "description": "Kodikаs kaksio Sipoon Tolkisissa lähellä merta. Asunto tarjoaa rauhallisen asumisvaihtoehdon lähellä Helsingin metropolialuetta. Rantatunneelma ja viheralueet ovat aivan vieressä. Yhtiövastike on erittäin kohtuullinen.",
+    "image": "10.png",
+    "latitude": 60.2565,
+    "longitude": 25.4432
+  }
+]
